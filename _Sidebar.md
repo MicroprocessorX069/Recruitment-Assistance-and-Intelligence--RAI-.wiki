@@ -8,6 +8,6 @@
 
 **Data Analysis**
 
-* [Feature Engineering](https://github.com/MicroprocessorX069/Recruitment-Assistance-and-Intelligence--RAI-/wiki/Data-Analysis)
-* [Feature Analysis](https://github.com/MicroprocessorX069/Recruitment-Assistance-and-Intelligence--RAI-/wiki/Data-Analysis)
+* [Feature Engineering](https://github.com/MicroprocessorX069/Recruitment-Assistance-and-Intelligence--RAI-/wiki/Features-Analysis)
+* [Feature Analysis](https://github.com/MicroprocessorX069/Recruitment-Assistance-and-Intelligence--RAI-/wiki/Features-Analysis)
 * [Ground Truth Analysis](https://github.com/MicroprocessorX069/Recruitment-Assistance-and-Intelligence--RAI-/wiki/Ground-Truth-Analysis)
