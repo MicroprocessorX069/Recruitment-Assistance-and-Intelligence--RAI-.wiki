@@ -55,6 +55,9 @@ Mean samples per index value: 22.2
 
 Index with max samples/ Peak of the distribution: 8
 
+![all in for 50](https://docs.google.com/spreadsheets/d/e/2PACX-1vSWrqRChj7x1v27RYQm7qtRYIuTptcVRGM658cW3FJMWId-1WPIn3--l3mCIT3EL-Hjga-PzxCD7Aum/pubchart?oid=1469898244&format=image)
+
+![Compliance of oration index and confidence](https://docs.google.com/spreadsheets/d/e/2PACX-1vSWrqRChj7x1v27RYQm7qtRYIuTptcVRGM658cW3FJMWId-1WPIn3--l3mCIT3EL-Hjga-PzxCD7Aum/pubchart?oid=880549358&format=image)
 ##Inference on the analysis
 
 The no. of samples of corner indexed candidates (candidates with indices lower than 3 and higher than 9) is lower, which biases the dataset. 
