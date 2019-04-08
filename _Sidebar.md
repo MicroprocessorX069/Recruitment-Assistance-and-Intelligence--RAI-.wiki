@@ -1,6 +1,7 @@
 **Home**
 
 * [About RAI](https://github.com/MicroprocessorX069/Recruitment-Assistance-and-Intelligence--RAI-/wiki)
+* [Snapshots of software](https://github.com/MicroprocessorX069/Recruitment-Assistance-and-Intelligence--RAI-/wiki/Snapshots-of-software)
 
 **Understanding the data**
 
