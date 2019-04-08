@@ -54,3 +54,8 @@ This is a biased Normal distribution with following stats:
 Mean samples per index value: 22.2
 
 Index with max samples/ Peak of the distribution: 8
+
+##Inference on the analysis
+
+The no. of samples of corner indexed candidates (candidates with indices lower than 3 and higher than 9) is lower, which biases the dataset. 
+TO dO here 
