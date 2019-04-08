@@ -23,10 +23,22 @@ survey
 ## Survey Analysis
 * ### Confidence
 ![](https://docs.google.com/spreadsheets/d/e/2PACX-1vSWrqRChj7x1v27RYQm7qtRYIuTptcVRGM658cW3FJMWId-1WPIn3--l3mCIT3EL-Hjga-PzxCD7Aum/pubchart?oid=2011008188&format=image)
+This is a biased Normal distribution with following stats:
+Mean samples per index value: 22.2
+Index with max samples/ Peak of the distribution: 8
 * ### Fluency
 Distribution of Fluency
 ![](https://docs.google.com/spreadsheets/d/e/2PACX-1vSWrqRChj7x1v27RYQm7qtRYIuTptcVRGM658cW3FJMWId-1WPIn3--l3mCIT3EL-Hjga-PzxCD7Aum/pubchart?oid=148865239&format=image)
+This is a biased Normal distribution with following stats:
+Mean samples per index value: 22.2
+Index with max samples/ Peak of the distribution: 8
 * ### Energetic
 ![](https://docs.google.com/spreadsheets/d/e/2PACX-1vSWrqRChj7x1v27RYQm7qtRYIuTptcVRGM658cW3FJMWId-1WPIn3--l3mCIT3EL-Hjga-PzxCD7Aum/pubchart?oid=1607463118&format=image)
+This is a biased Normal distribution with following stats:
+Mean samples per index value: 22.2
+Index with max samples/ Peak of the distribution: 8
 * ### Stability
 ![](https://docs.google.com/spreadsheets/d/e/2PACX-1vSWrqRChj7x1v27RYQm7qtRYIuTptcVRGM658cW3FJMWId-1WPIn3--l3mCIT3EL-Hjga-PzxCD7Aum/pubchart?oid=395930211&format=image)
+This is a biased Normal distribution with following stats:
+Mean samples per index value: 22.2
+Index with max samples/ Peak of the distribution: 8
