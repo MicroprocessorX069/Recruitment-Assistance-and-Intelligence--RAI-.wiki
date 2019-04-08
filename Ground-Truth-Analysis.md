@@ -1,1 +1,32 @@
-All analysis of ground truth show up here
+## Oration Index
+***
+
+Since no indices are defined for speaking performance unlike ‘automated readability index (ARI)’ for complexity of reading of text, we defined a new terminology, Oration Index (OI)
+
+> ## A grade point scale to judge the oratory performance of the candidate. In simple terms, ”How well did the speaker speak?” ##
+> 
+
+![Oration Index](https://i.ibb.co/wcrZZym/oration-index.png)
+According to our research, OI depends on four constructs (PTO)
+* ### Confidence
+* ### Fluency
+* ### Energetic
+* ### Stability
+
+***
+
+## Process of labelling the dataset
+survey
+
+***
+
+## Survey Analysis
+* ### Confidence
+![](https://docs.google.com/spreadsheets/d/e/2PACX-1vSWrqRChj7x1v27RYQm7qtRYIuTptcVRGM658cW3FJMWId-1WPIn3--l3mCIT3EL-Hjga-PzxCD7Aum/pubchart?oid=2011008188&format=image)
+* ### Fluency
+Distribution of Fluency
+![](https://docs.google.com/spreadsheets/d/e/2PACX-1vSWrqRChj7x1v27RYQm7qtRYIuTptcVRGM658cW3FJMWId-1WPIn3--l3mCIT3EL-Hjga-PzxCD7Aum/pubchart?oid=148865239&format=image)
+* ### Energetic
+![](https://docs.google.com/spreadsheets/d/e/2PACX-1vSWrqRChj7x1v27RYQm7qtRYIuTptcVRGM658cW3FJMWId-1WPIn3--l3mCIT3EL-Hjga-PzxCD7Aum/pubchart?oid=1607463118&format=image)
+* ### Stability
+![](https://docs.google.com/spreadsheets/d/e/2PACX-1vSWrqRChj7x1v27RYQm7qtRYIuTptcVRGM658cW3FJMWId-1WPIn3--l3mCIT3EL-Hjga-PzxCD7Aum/pubchart?oid=395930211&format=image)
