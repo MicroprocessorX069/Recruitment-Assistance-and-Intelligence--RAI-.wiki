@@ -57,8 +57,9 @@ Index with max samples/ Peak of the distribution: 8
 
 ![all in for 50](https://docs.google.com/spreadsheets/d/e/2PACX-1vSWrqRChj7x1v27RYQm7qtRYIuTptcVRGM658cW3FJMWId-1WPIn3--l3mCIT3EL-Hjga-PzxCD7Aum/pubchart?oid=1469898244&format=image)
 
-![Compliance of oration index and confidence](https://docs.google.com/spreadsheets/d/e/2PACX-1vSWrqRChj7x1v27RYQm7qtRYIuTptcVRGM658cW3FJMWId-1WPIn3--l3mCIT3EL-Hjga-PzxCD7Aum/pubchart?oid=880549358&format=image)
-##Inference on the analysis
+## Inference on the analysis
 
-The no. of samples of corner indexed candidates (candidates with indices lower than 3 and higher than 9) is lower, which biases the dataset. 
-TO dO here 
+* The no. of samples of corner indexed candidates (candidates with indices lower than 3 and higher than 9) is lower, which biases the dataset. 
+* A small change in confidence shows a large change in Oration index. i.e. Confidence is important for judging the speech quality of the speaker. (Avg. change in Oration Index is 6.3% change for 1% change in Confidence)
+* Energetic is the most directly related feature to oration index
+
