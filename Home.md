@@ -25,8 +25,8 @@ analysing the content and syntactics of the same.
 
 
 
-[Detailed Information](https://drive.google.com/file/d/1aYpd417wrNyOjvS-JaMe-GhDrhqz2yEq/view)
-[Snapshots of the software](https://drive.google.com/file/d/11y8EboovcCO-lvg6pWeeMcCNWFc_PHir/view)
-[Video Working of the software](https://drive.google.com/file/d/1UK6sjom0YsWZqZzFOLTsUODAzU237kk_/view)
-[IEEE Xplore Research Paper](https://ieeexplore.ieee.org/document/8662991)
+* [Detailed Information](https://drive.google.com/file/d/1aYpd417wrNyOjvS-JaMe-GhDrhqz2yEq/view)
+* [Snapshots of the software](https://drive.google.com/file/d/11y8EboovcCO-lvg6pWeeMcCNWFc_PHir/view)
+* [Video Working of the software](https://drive.google.com/file/d/1UK6sjom0YsWZqZzFOLTsUODAzU237kk_/view)
+* [IEEE Xplore Research Paper](https://ieeexplore.ieee.org/document/8662991)
 
